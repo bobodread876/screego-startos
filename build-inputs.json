@@ -1,0 +1,21 @@
+{
+  "screego": "4ae5f443190be0ffa192a950531cf0aef646162b",
+  "archive": "f478b2af7d6d2d80cf1a6a42271b8c4ebeed8291368c9d4b31bcfe733cf73a60",
+  "patch": "a5b98eab90c3fe9fe3a2c0f06f2d4548e66b2bdc4364fd1b1bc32ea128319879",
+  "go": "1.27.5",
+  "node": "26.12.1",
+  "yarn": "1.22.22",
+  "linux": {
+    "amd64": "f4c8c3986b1f4221544bea90282c7c9433c4069ecf0777a4cfda3ca54bb472c6",
+    "arm64": "9bd2e3136ef9070d1ef3dbed7279116d51dc2f814546dc5f8ba48d543c6bd29e"
+  },
+  "browser": {
+    "apple-touch-icon.png": "662e23e433e2f364c411eb010da2f459169c1fe9444a370bb2a1d84716574647",
+    "assets/index-BOAee33m.js": "c1eb874a8f11f0f1d162bd777bdbbe110a41d61b57547ad0158de9faf10ef469",
+    "assets/index-CqaSkAwb.css": "77f0e6060602da12d12ad164fac9a0f979a7e6328b742a889bc95fe3fe7fe3cb",
+    "favicon.ico": "9e67d08b98f5b05a031f186f8001a5c562e93f78fd5c25c619e401a4aed29524",
+    "index.html": "cb6c63937b82cc915197461be6c95742a7b486a73fffab4d5c7c349d4a1c08bb",
+    "logo.svg": "91e8e04cb8f4d48970b46f1680539b754da54cee6fa6b2f4a6a2ab4d963e3226",
+    "og-banner.png": "ad096bf5162dd76010bb7be3c3fc678f0ee449dff54eedffdb9317537d4d3f45"
+  }
+}
